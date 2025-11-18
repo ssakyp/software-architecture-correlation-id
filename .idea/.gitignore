@@ -1,0 +1,32 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# Build
+/target/
+/out/
+
+# Maven wrapper caches
+/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated test artifacts you may not want in source (optional)
+/correlation_table.txt
+/commentary.txt
+/submission.zip
